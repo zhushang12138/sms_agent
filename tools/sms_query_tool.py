@@ -3,7 +3,7 @@ import requests
 
 class SmsQueryTool:
 
-    API = "xxx"
+    API = "http://sms.dc.servyou-it.com/hummer/manager/trace/status/query"
 
     def query(self, mobile):
 
